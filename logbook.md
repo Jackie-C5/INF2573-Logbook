@@ -85,7 +85,7 @@ Sending every receipt and fridge photo to a cloud model has consequences the gui
 
 ### Reflection
 
-This week we had a discussion on having a camera set up in fridges to help the scanning processes, making it less tedious for the user. The team went back and forth on this idea, which I was against. My first question was who was going to pay for this addition and how would it be compatible with different fridges. If it was the user's responsibility, I argued it would be more work for the user to have to purchase and set up a camera. I mentioned the idea of using speech to audio instead as an alternative.&#32;
+This week we had a discussion on having a camera set up in fridges to help the scanning processes, making it less tedious for the user. The team went back and forth on this idea, which I was against. My first question was who was going to pay for this addition and how would it be compatible with different fridges. If it was the user's responsibility, I argued it would be more work for the user to have to purchase and set up a camera. I mentioned the idea of using speech to audio instead as an alternative.
 
 ### AI use
 
@@ -105,7 +105,7 @@ My usability test the same week showed the irony concretely. The review and edit
 
 I ran a usability session with my participant on Sunday, October 18. They understood "use soon" immediately and found scanning and recipes the most useful features. But they couldn't find receipt scanning from the empty-fridge prompt, faced three competing "add" entry points, and a manually added apple was filed as "Other".. They also pointed out some bugs such as, there being no save button after editing an item. They also noted how they would use an app like this and how in comparison to the logging this was a fun way to do so
 
-I also organized the pitch week. I booked and led the Sunday pitch planning, the Monday slide revisions, the Tuesday check-in and the Wednesday mock run before the pitch on Thursday, October 22.&#32;
+I also organized the pitch week. I booked and led the Sunday pitch planning, the Monday slide revisions, the Tuesday check-in and the Wednesday mock run before the pitch on Thursday, October 22.
 
 ### Wider implications
 
@@ -179,7 +179,7 @@ I used Claude to read our Git history and draft this entry. I checked each commi
 
 ### Reading to decision
 
-&#32;In class we decided to **personalise recipe suggestions from onboarding answers** through a predefined system prompt. For example, a user who chose "beginner" gets easy recipes. Settings would let them change those choices later. We rejected a free-text "What food do you like?" field. It would cost more tokens and ask more of the user.
+In class we decided to **personalise recipe suggestions from onboarding answers** through a predefined system prompt. For example, a user who chose "beginner" gets easy recipes. Settings would let them change those choices later. We rejected a free-text "What food do you like?" field. It would cost more tokens and ask more of the user.
 
 This follows Amershi's G17 (provide global controls) and G13 (learn from the user). It also finally answers Majid's midterm question: what if someone only uses a microwave? My onboarding questions became inputs that change what the AI produces, not just a profile.
 
@@ -187,7 +187,7 @@ The same meeting faced a slow model. Our fastest recipe generation was about six
 
 ### My contribution
 
-I opened the meeting, and mentioned adding the onboarding cooking level to the recipe prompt.  A teammate took on building the personalized notif prompt, which depends on my onboarding answers being stored. My work this week was making the onboarding data usable by the recipe feature.&#32;
+I opened the meeting, and mentioned adding the onboarding cooking level to the recipe prompt.  A teammate took on building the personalized notif prompt, which depends on my onboarding answers being stored. My work this week was making the onboarding data usable by the recipe feature.
 
 ### Wider Implications
 
